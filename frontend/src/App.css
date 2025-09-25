@@ -1,0 +1,93 @@
+/* @import "tailwindcss"; */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+
+}
+
+.layout {
+    height: 100vh;
+    background-image: linear-gradient(to bottom, white, #dbeafe, white);
+}
+
+.logo {
+    font-weight: 800;
+}
+
+.nav-room {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 4px;
+}
+
+.nav-link {
+    display: flex;
+    column-gap: 16px;
+
+
+}
+
+.nav-link li {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+
+}
+
+a {
+    text-decoration: none;
+
+}
+
+a:hover {
+    color: rgb(20, 255, 196);
+    transition: color 0.2s ease-out;
+}
+
+
+.btn {
+    all: unset;
+    font-size: 12;
+    padding: 6px 12px;
+    background-color: #1C64F2;
+    border-radius: 7px;
+}
+
+li .btn {
+    display: flex;
+    justify-content: flex-start;
+    color: whitesmoke;
+    text-shadow: 1px 2px 2px #000000;
+}
+
+
+/* hero  */
+
+.form_q { 
+    background-color: #dfe6ee;
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 12px;
+margin: 0 auto;    
+
+}
+
+
+.heading {
+    margin-top: 60px;
+    font-size: 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pr p {}

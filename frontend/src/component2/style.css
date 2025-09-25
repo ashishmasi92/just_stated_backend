@@ -1,0 +1,39 @@
+
+
+.wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.accordian{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid beige;
+    margin: 20px;
+
+    width: 700px;
+    padding: 20px;
+
+}
+
+.item{
+    background-color: beige;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 10px;
+}
+
+.content{
+    width: 400px;
+    text-align: center;
+}
